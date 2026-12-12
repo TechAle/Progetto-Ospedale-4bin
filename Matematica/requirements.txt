@@ -195,7 +195,7 @@ jupyter==1.0.0
               decorator==4.4.2
               ipython-genutils==0.2.0
               six==1.14.0
-          mistune==0.8.4
+          mistune==3.3.4
           nbformat==5.0.6
             ipython-genutils==0.2.0
             jsonschema==3.2.0
@@ -338,7 +338,7 @@ jupyter==1.0.0
         decorator==4.4.2
         ipython-genutils==0.2.0
         six==1.14.0
-    mistune==0.8.4
+    mistune==3.3.4
     nbformat==5.0.6
       ipython-genutils==0.2.0
       jsonschema==3.2.0
@@ -439,7 +439,7 @@ jupyter==1.0.0
           decorator==4.4.2
           ipython-genutils==0.2.0
           six==1.14.0
-      mistune==0.8.4
+      mistune==3.3.4
       nbformat==5.0.6
         ipython-genutils==0.2.0
         jsonschema==3.2.0
