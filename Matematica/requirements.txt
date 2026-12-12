@@ -31,12 +31,12 @@ jupyter==1.0.0
       python-dateutil==2.8.1
         six==1.14.0
       pyzmq==19.0.0
-      tornado==6.0.4
+      tornado==6.6.1
       traitlets==4.3.3
         decorator==4.4.2
         ipython-genutils==0.2.0
         six==1.14.0
-    tornado==6.0.4
+    tornado==6.6.1
     traitlets==4.3.3
       decorator==4.4.2
       ipython-genutils==0.2.0
@@ -70,12 +70,12 @@ jupyter==1.0.0
         python-dateutil==2.8.1
           six==1.14.0
         pyzmq==19.0.0
-        tornado==6.0.4
+        tornado==6.6.1
         traitlets==4.3.3
           decorator==4.4.2
           ipython-genutils==0.2.0
           six==1.14.0
-      tornado==6.0.4
+      tornado==6.6.1
       traitlets==4.3.3
         decorator==4.4.2
         ipython-genutils==0.2.0
@@ -150,12 +150,12 @@ jupyter==1.0.0
             python-dateutil==2.8.1
               six==1.14.0
             pyzmq==19.0.0
-            tornado==6.0.4
+            tornado==6.6.1
             traitlets==4.3.3
               decorator==4.4.2
               ipython-genutils==0.2.0
               six==1.14.0
-          tornado==6.0.4
+          tornado==6.6.1
           traitlets==4.3.3
             decorator==4.4.2
             ipython-genutils==0.2.0
@@ -172,7 +172,7 @@ jupyter==1.0.0
           python-dateutil==2.8.1
             six==1.14.0
           pyzmq==19.0.0
-          tornado==6.0.4
+          tornado==6.6.1
           traitlets==4.3.3
             decorator==4.4.2
             ipython-genutils==0.2.0
@@ -246,8 +246,8 @@ jupyter==1.0.0
         Send2Trash==1.5.0
         terminado==0.8.3
           ptyprocess==0.6.0
-          tornado==6.0.4
-        tornado==6.0.4
+          tornado==6.6.1
+        tornado==6.6.1
         traitlets==4.3.3
           decorator==4.4.2
           ipython-genutils==0.2.0
@@ -281,12 +281,12 @@ jupyter==1.0.0
         python-dateutil==2.8.1
           six==1.14.0
         pyzmq==19.0.0
-        tornado==6.0.4
+        tornado==6.6.1
         traitlets==4.3.3
           decorator==4.4.2
           ipython-genutils==0.2.0
           six==1.14.0
-      tornado==6.0.4
+      tornado==6.6.1
       traitlets==4.3.3
         decorator==4.4.2
         ipython-genutils==0.2.0
@@ -317,7 +317,7 @@ jupyter==1.0.0
       python-dateutil==2.8.1
         six==1.14.0
       pyzmq==19.0.0
-      tornado==6.0.4
+      tornado==6.6.1
       traitlets==4.3.3
         decorator==4.4.2
         ipython-genutils==0.2.0
@@ -394,12 +394,12 @@ jupyter==1.0.0
         python-dateutil==2.8.1
           six==1.14.0
         pyzmq==19.0.0
-        tornado==6.0.4
+        tornado==6.6.1
         traitlets==4.3.3
           decorator==4.4.2
           ipython-genutils==0.2.0
           six==1.14.0
-      tornado==6.0.4
+      tornado==6.6.1
       traitlets==4.3.3
         decorator==4.4.2
         ipython-genutils==0.2.0
@@ -416,7 +416,7 @@ jupyter==1.0.0
       python-dateutil==2.8.1
         six==1.14.0
       pyzmq==19.0.0
-      tornado==6.0.4
+      tornado==6.6.1
       traitlets==4.3.3
         decorator==4.4.2
         ipython-genutils==0.2.0
@@ -490,8 +490,8 @@ jupyter==1.0.0
     Send2Trash==1.5.0
     terminado==0.8.3
       ptyprocess==0.6.0
-      tornado==6.0.4
-    tornado==6.0.4
+      tornado==6.6.1
+    tornado==6.6.1
     traitlets==4.3.3
       decorator==4.4.2
       ipython-genutils==0.2.0
@@ -525,12 +525,12 @@ jupyter==1.0.0
         python-dateutil==2.8.1
           six==1.14.0
         pyzmq==19.0.0
-        tornado==6.0.4
+        tornado==6.6.1
         traitlets==4.3.3
           decorator==4.4.2
           ipython-genutils==0.2.0
           six==1.14.0
-      tornado==6.0.4
+      tornado==6.6.1
       traitlets==4.3.3
         decorator==4.4.2
         ipython-genutils==0.2.0
@@ -545,7 +545,7 @@ jupyter==1.0.0
       python-dateutil==2.8.1
         six==1.14.0
       pyzmq==19.0.0
-      tornado==6.0.4
+      tornado==6.6.1
       traitlets==4.3.3
         decorator==4.4.2
         ipython-genutils==0.2.0
