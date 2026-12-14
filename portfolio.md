@@ -1,20 +1,20 @@
 ---
 name: Ospedale di Novara
-tagline: Lo stesso problema risolto due volte, desktop e web
-description: Progetto scolastico completo, sviluppato in gruppo, con due implementazioni dello stesso dominio, un'app desktop in C# che legge i dati di medici e pazienti da CSV e una versione web che fa lo stesso nel browser. Rispondono a due domande, chi è il primario di un reparto e quanti contagi ci sono.
-highlight: Due versioni, stesso dominio
+tagline: Un gestionale ospedaliero, in WPF e nel browser
+description: Progetto scolastico in gruppo con due implementazioni dello stesso dominio, un'app WPF in C# con LINQ e Task in parallelo e una versione web in JavaScript che legge i CSV nel browser. Sono stato capo gruppo e ho sviluppato entrambe le versioni.
+highlight: C# e WPF · 2 versioni · parallelismo
 stack:
-  - C#
-  - .NET
-  - WPF
-  - JavaScript
-languages: [C#, JavaScript]
+  linguaggi: [C#, JavaScript]
+  desktop: [WPF]
+  backend: [.NET]
 types: [fullstack, concorrenza]
 priority: 4
 status: finished
 start_date: 2020-04
 end_date: 2020-06
 ---
+
+Lo stesso gestionale ospedaliero costruito due volte, in WPF e nel browser, per capire come cambia il progetto quando cambiano i vincoli.
 
 ## Contesto
 
